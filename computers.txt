@@ -1,0 +1,4 @@
+# Sample computers list — one host per line. Lines starting with # are comments.
+127.0.0.1
+google.com
+# Add other hostnames or IPs below

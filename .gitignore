@@ -1,0 +1,8 @@
+﻿# Visual Studio / Windows
+Thumbs.db
+Desktop.ini
+*.log
+# Node etc (if any)
+node_modules/
+# Ignore local submission screenshots if outside repo
+Submission_Screenshots/
